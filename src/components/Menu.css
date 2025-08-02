@@ -1,0 +1,33 @@
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+.menu-btn {
+  font-size: 20px;
+  padding: 10px 17px;
+  border-radius: 32px;
+  border: 2px solid #222;
+  background: #fff;
+  box-shadow: 2px 4px 0 #bbb;
+  cursor: pointer;
+  font-weight: 500;
+  color: #888;
+  transition: all 0.1s;
+  text-decoration: none;
+  display: inline-block;
+}
+.menu-btn.active {
+  color: #111;
+  font-weight: bold;
+  background: #fff;
+}
+.menu-btn.disabled {
+  color: #bbb;
+  border-color: #bbb;
+  cursor: not-allowed;
+  background: #f7f7f7;
+  box-shadow: 2px 4px 0 #eee;
+}

@@ -1,0 +1,74 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 48px 0 48px;
+  position: relative;
+}
+.header-logo {
+  height: 60px;
+  display: block;
+}
+.header-search {
+  display: flex;
+  align-items: center;
+  width: 50%;
+  background: #fff;
+  border: 2px solid #222;
+  border-radius: 32px;
+  box-shadow: 2px 4px 0 #bbb;
+  padding: 0 16px;
+  height: 60px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  top: 32px;
+  z-index: 1;
+}
+.header-search-category {
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  margin-right: 8px;
+  outline: none;
+  height: 100%;
+}
+.header-search-divider {
+  width: 1px;
+  height: 32px;
+  background: #ccc;
+  margin: 0 12px;
+  display: inline-block;
+}
+.header-search-input {
+  flex: 1;
+  border: none;
+  font-size: 18px;
+  outline: none;
+  background: transparent;
+  height: 100%;
+}
+.header-search-btn {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.header-login-btn {
+  font-size: 20px;
+  padding: 10px 32px;
+  border-radius: 32px;
+  border: 2px solid #222;
+  background: #fff;
+  box-shadow: 2px 4px 0 #bbb;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: "Paperlogy", sans-serif;
+  height: 60px;
+  display: flex;
+  align-items: center;
+}
